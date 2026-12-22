@@ -22,6 +22,11 @@ locale = "en"
 [languages.en.params]
 displayName = "EN"
 
+[[languages.en.menu.main]]
+name = "Tags"
+pageRef = "tags"
+weight = 20
+
 [languages.zh]
 label = "中文"
 weight = 2
@@ -30,6 +35,11 @@ locale = "zh-CN"
 
 [languages.zh.params]
 displayName = "中文"
+
+[[languages.zh.menu.main]]
+name = "标签"
+pageRef = "tags"
+weight = 20
 
 # -------------------------
 # Global Params (Blowfish)
@@ -54,6 +64,11 @@ showTitle = true
 
 # 是否显示目录
 toc = true
+
+showTaxonomies = true
+showTags = true
+showCategories = true
+showCategoriesInSecondaryColor = true
 
 # -------------------------
 # Optional SEO / UX

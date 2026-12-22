@@ -1,6 +1,6 @@
 ---
 title: "Why I Dropped HFish and Built My Own Multi-Honeypot Platform, Honetix"
-date: 2026-12-22
+date: 2026-12-22T11:00:00-03:30
 draft: false
 
 translationKey: honetix-honeypot-platform-intro

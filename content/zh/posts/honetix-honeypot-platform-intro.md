@@ -1,6 +1,6 @@
 ---
 title: "为什么我放弃了 HFish，自己搭了一套多蜜罐平台 Honetix"
-date: 2026-12-22
+date: 2026-12-22T11:00:00-03:30
 draft: false
 
 translationKey: honetix-honeypot-platform-intro
